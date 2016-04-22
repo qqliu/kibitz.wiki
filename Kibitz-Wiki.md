@@ -45,6 +45,6 @@ Attempt at creating a standalone recommendation widget for plugging into any int
 
 This is the Thrift file that is used to generate the [Recommender, RecommenderService, Item](https://github.com/qqliu/kibitz/tree/master/src/kibitz) files found in the src/kibitz directory. To read up on Thrift, see [Apache Thrift](https://thrift.apache.org/).
 
-### [kibitz](https://github.com/qqliu/kibitz/tree/master/kibitz)
+### [kibitz](https://github.com/qqliu/kibitz/tree/master/kibitz):
 
 Contains probably outdated Thrift generated client files.
